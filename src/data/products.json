@@ -1,0 +1,61 @@
+[
+    {
+  "id": "p-airpods-pro-2",
+  "name": "AirPods Pro 2",
+  "brand": "Apple",
+  "category": "audifonos",
+  "price": 115.00,
+  "images": [
+    "/products/Airpods-Pro-2-1.png",
+    "/products/Airpods-Pro-2-2.png",
+    "/products/Airpods-Pro-2-3.png"
+  ],
+  "description": "AirPods Pro 2. Con Cancelación Activa de Ruido nivel pro, Audio Adaptativo, modo Ambiente, Audio Espacial personalizado y funcionalidades de salud auditiva como Reducción de Ruidos Altos, Amplificación de la Conversación y Sonidos de Fondo.",
+  "tags": ["audifonos", "apple", "bluetooth", "anc"]
+},
+   {
+  "id": "p-airpods-pro-3",
+  "name": "AirPods Pro 3",
+  "brand": "Apple",
+  "category": "audifonos",
+  "price": 130.00,
+  "images": [
+    "/products/Airpods-Pro-3-1.png",
+    "/products/Airpods-Pro-3-2.png"
+  ],
+  "description": "AirPods Pro 3. Hasta 2 veces más Cancelación Activa de Ruido que los AirPods Pro 2. Ahora con detección de la frecuencia cardiaca, Traducción en Vivo, mayor duración de la batería y avances en salud auditiva. Rediseñados para un ajuste más seguro.",
+  "tags": ["audifonos", "apple", "bluetooth", "anc"]
+},
+   {
+  "id": "p-airpods-4",
+  "name": "AirPods 4",
+  "brand": "Apple",
+  "category": "audifonos",
+  "price": 100.00,
+  "images": [
+    "/products/Airpods-4-1.png",
+    "/products/Airpods-4-2.png",
+    "/products/Airpods-4-3.png"
+  ],
+  "description": "AirPods Pro 3. Hasta 2 veces más Cancelación Activa de Ruido que los AirPods Pro 2. Ahora con detección de la frecuencia cardiaca, Traducción en Vivo, mayor duración de la batería y avances en salud auditiva. Rediseñados para un ajuste más seguro.",
+  "tags": ["audifonos", "apple", "bluetooth", "anc"]
+}
+,
+   {
+  "id": "Iphone-13",
+  "name": "Iphone 13",
+  "brand": "Apple",
+  "category": "Celulares",
+  "price": 1850.00,
+  "images": [
+    "/products/Iphone-13-1.png",
+    "/products/Iphone-13-2.png",
+    "/products/Iphone-13-3.png",
+    "/products/Iphone-13-4.png"
+  ],
+  "description": "iPhone 13. Sistema de dos cámaras. Chip A15 Bionic superrápido. Batería para todo el día. Diseño resistente. Y una espectacular pantalla Super Retina XDR.",
+  "tags": ["celular", "apple", "iphone"]
+}
+
+
+]
